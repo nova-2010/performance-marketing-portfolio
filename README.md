@@ -1,27 +1,31 @@
-# Performance Marketing Portfolio
+# Navabharathi V — Performance Marketing Portfolio
 
-A responsive static portfolio website for a performance marketing professional. Built with HTML, CSS and vanilla JavaScript; ready for GitHub Pages.
+This repository contains the public portfolio website for Navabharathi V.
 
-## Before publishing
-1. Replace `YOUR_EMAIL@example.com` and `YOUR-LINKEDIN` in `index.html`.
-2. Confirm that the aggregate figures in the results strip are approved for public disclosure. Remove them if approval is not confirmed.
-3. Validate every case-study statement against work you personally performed. Edit any wording that overstates your role.
-4. Keep organisation and campaign names anonymised. Do not add internal screenshots, spend, revenue, campaign-level results, dashboards or reports.
-5. Add a resume link only after selecting the public-safe resume version.
+## Run locally
+Open `index.html` in a modern browser, or serve this directory with any static web server. The site is designed for GitHub Pages and other static hosting.
 
-## Publish with GitHub Pages
-1. Upload all files and folders from this project to the repository root.
-2. Open **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-4. After GitHub Pages finishes deploying, the site will be available at:
-   `https://nova-2010.github.io/performance-marketing-portfolio/`
+## Website contents
+- Career introduction and integrated progression across Namma Technologies, Isha Foundation and concurrent Dfren Marketing Agency work.
+- Original uploaded professional portrait (used without AI replacement).
+- Original illustrative campaign artwork for multilingual awareness, business-leadership acquisition, event registrations, community contributions, profile growth, subscriptions and e-commerce/course acquisition.
+- Interactive campaign filters and detailed case studies.
+- Career-level performance snapshot and searchable campaign results library.
+- Campaign workflow, funnel, skills, tools, experience, education and contact sections.
+- Public-safe resume PDF.
 
-## Files
-- `index.html` — page content and structure
-- `styles.css` — responsive styling
-- `script.js` — mobile navigation and footer year
+## Confidentiality and reporting rules
+- Employer names are shown in the professional experience section. Individual campaign case studies use category-based names and do not repeat employer or original programme names.
+- No advertising spend, revenue, client-level financial breakdowns, internal screenshots or internal dashboards are published.
+- Aggregate career metrics are kept separate from individual campaign records. Individual records are not added together unless their reporting scope is verified.
+- The business-leadership programme summary (approximately 7.5K leads, 61 registrations and up to 9x reported ROAS) is retained as a distinct summary record. Two 2026 lead records (approximately 5.25K and 2.57K) remain separate and are not combined with that summary.
+- The 20x–50x ROAS range is presented as a selected historical outcome across high-ticket funnels, not attributed to one campaign. Supporting scope should be retained privately for interview validation.
+- Selected agency client work is described as 3x+ ROAS; this is not represented as a result for every account.
+- Lead quality and MQL-to-SQL progression are described as assessed in collaboration with the sales team. Direct lead follow-up is not claimed.
+- All figures are rounded. Confirm source records and reporting windows before materially updating public claims.
 
-## Content notes
-- Aggregate results are presented separately and are not attributed to any individual case study.
-- Organisation and campaign identities are anonymised.
-- No spend, revenue, campaign-level performance breakdowns or internal screenshots are included.
+## Image policy
+Campaign visuals are original illustrative artwork inspired by broad subject categories. They are not copied from the employer website and are not documentary evidence of actual campaigns. The Adiyogi-inspired awareness visual and business-leadership seminar visual are used as category illustrations.
+
+## Resume
+`assets/navabharathi-resume.pdf` is the public-safe resume version intended for download from the portfolio.
